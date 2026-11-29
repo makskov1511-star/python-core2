@@ -22,7 +22,7 @@ numbers = [-5, -4, -1, 0, 2, 3, 6, 9]
 
 even, odd, positive, negative = sort_numbers(numbers)
 
-print("Парні числа:", even)
-print("Непарні числа:", odd)
+print("Парні числа:", len(even))
+print("Непарні числа:", len(even))
 print("Позитивні числа:", positive)
 print("Негативні числа:", negative)
